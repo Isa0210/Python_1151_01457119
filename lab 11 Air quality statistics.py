@@ -2,7 +2,7 @@ import sys
 import numpy as np
 import pandas as pd
 
-CSV_PATH = "aqx_p_488.csv"  # 依實際檔名修改
+CSV_PATH = "aqx_p_488.csv"
 
 df = pd.read_csv(CSV_PATH)
 
